@@ -1,0 +1,65 @@
+[
+    {
+        "index": 0,
+        "title": "",
+        "ariaLabel": null,
+        "role": null,
+        "text": "",
+        "circles": 0,
+        "paths": 2
+    },
+    {
+        "index": 1,
+        "title": "",
+        "ariaLabel": null,
+        "role": null,
+        "text": "",
+        "circles": 0,
+        "paths": 1
+    },
+    {
+        "index": 2,
+        "title": "",
+        "ariaLabel": null,
+        "role": null,
+        "text": "",
+        "circles": 1,
+        "paths": 1
+    },
+    {
+        "index": 3,
+        "title": "",
+        "ariaLabel": null,
+        "role": null,
+        "text": "",
+        "circles": 0,
+        "paths": 2
+    },
+    {
+        "index": 4,
+        "title": "",
+        "ariaLabel": null,
+        "role": null,
+        "text": "",
+        "circles": 0,
+        "paths": 3
+    },
+    {
+        "index": 5,
+        "title": "Andaman and Nicobar",
+        "ariaLabel": "India, with one dot per city sized by how many AI startups are listed there",
+        "role": "group",
+        "text": "Andaman and NicobarAndhra PradeshArunachal PradeshAssamBiharChandigarhChhattisgarhDadra and Nagar HaveliDaman and DiuDelhiGoaGujaratHaryanaHimachal PradeshJammu and KashmirJharkhandKarnatakaKeralaLadakhLakshadweepMadhya PradeshMaharashtraManipurMeghalayaMizoramNagalandOdishaPuducherryPunjabRajasthanSikkimTamil NaduTripuraUttar PradeshUttarakhandWest BengalBengaluru, 61 startupsMumbai, 17 startupsGurugram, 16 startupsChennai, 14 startupsNoida, 14 startupsPune, 12 startupsHyderabad, 9 startupsMohali, 9 startupsAhmedabad, 7 startupsNew Delhi, 5 startupsChandigarh, 4 startupsJaipur, 4 startupsCoimbatore, 3 startupsIndore, 3 startupsKochi, 3 startupsKolkata, 2 startupsThiruvananthapuram, 2 startupsBhopal, 1 startupBhubaneswar, 1 startupBengaluru 61Mumbai 17Gurugram 16Chennai 14Pune 12Hyderabad 9Mohali 9Ahmedabad 7",
+        "circles": 76,
+        "paths": 36
+    },
+    {
+        "index": 6,
+        "title": "",
+        "ariaLabel": null,
+        "role": null,
+        "text": "",
+        "circles": 0,
+        "paths": 2
+    }
+]
